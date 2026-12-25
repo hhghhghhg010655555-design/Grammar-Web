@@ -1,0 +1,7 @@
+name = "grammar-garden-ai"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://hhghhghhg010655555-design.github.io"
+GEMINI_MODEL = "gemini-2.5-flash-lite"
